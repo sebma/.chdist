@@ -73,5 +73,6 @@ for distribNumber in $distribVersionList;do
 		echo "=> chdist apt-get $distribNumber update ..."
 		time chdist apt-get $distribNumber update 2>&1 | grep -v "deprecated"
 		which apt-file >/dev/null 2>&1 && echo && time chdist apt-file $distribNumber update 2>&1 | grep -v "deprecated"
+		echo
 	fi
 done
